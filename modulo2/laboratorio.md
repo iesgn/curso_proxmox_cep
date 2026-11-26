@@ -4,9 +4,10 @@ En este curso vamos a montar un laboratorio para aprender los
 conceptos más importantes de Proxmox VE. Por lo tanto, os proponemos lo
 siguiente:
 
-* La instalación de **un sólo nodo de Proxmox** en una máquina virtual. El
+* La instalación de **un solo nodo de Proxmox**. El
   ámbito de este curso no nos va a permitir el estudio de un clúster
   con varios servidores Proxmox.
+* La mejor alternativa es instalar Proxmox en un **ordenador físico** dedicado. Si no es posible, lo instalaremos en una **máquina virtual** de nuestro equipo. En ese caso usaremos **virtualización anidada** (máquinas virtuales que se ejecutan dentro de una máquina virtual) y las máquinas que creemos en Proxmox tendrán menos rendimiento, aunque suficiente para aprender.
 * La máquina virtual donde vamos a instalar Proxmox la podemos crear
   en cualquier hipervisor: **VirtualBox, VMWare, KVM, HyperV, ...**. Aunque en este curso vamos a suponer que elegimos VirtualBox como hipervisor más utilizado.
 
@@ -28,11 +29,6 @@ Podemos asignar menos recursos, pero reduciremos las posibilidades de crear much
 
 La máquina virtual debe tener una **interfaz de red de tipo "bridge"**; es decir, debe estar conectada a la misma red del
   anfitrión. Todas las máquinas virtuales y contenedores que creemos, por defecto, estarán conectados a la misma red.
-
-Quien tenga la opción de utilizar una máquina física dedicada para
-Proxmox puede hacerlo allí, pero no podemos considerar esta opción
-como la más habitual, por lo que asumiremos que la mayoría de los
-participantes utilizarán una máquina virtual en su propio equipo.
 
 ## Configuración especifica de VirtualBox para la instalación de Proxmox
 
