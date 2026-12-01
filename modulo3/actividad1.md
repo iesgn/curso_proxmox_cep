@@ -17,7 +17,7 @@ Para superar la actividad deberás entregar en un fichero comprimido los siguien
 2. Un pantallazo donde se vea el acceso a la máquina virtual una vez instalada usando la consola de Proxmox VE.
 3. Un pantallazo donde se vea la dirección IP configurada en la máquina.
 
-## Parte optativa (No hay que entregar nada)
+## Parte voluntaria (No hay que entregar nada)
 
 Si quieres practicar también con Windows, puedes crear una máquina virtual con el sistema operativo Windows. Para ello:
 
