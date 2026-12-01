@@ -100,5 +100,3 @@ Para seguir profundizando:
 * [Virtual Machines Settings](https://pve.proxmox.com/pve-docs/pve-admin-guide.html#qm_virtual_machines_settings)
 
 ---
-
-* [Vídeo: Creación de máquinas virtuales Linux](https://youtu.be/uh-Mm2MQ3sM)

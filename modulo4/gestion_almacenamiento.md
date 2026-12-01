@@ -74,6 +74,3 @@ Comprobamos que ahora tenemos un disco guardado en la fuente de almacenamiento *
 ## Disk Action → Reassign Owner
 
 Por último, la opción *Reassign Owner* nos permite pasar el disco a otra máquina virtual del mismo nodo: el disco desaparece de la máquina actual y aparece en la máquina que indiquemos.
-
-* [Vídeo: Gestión de los discos de una máquina virtual](https://youtu.be/lMNAJI4B81U)
-

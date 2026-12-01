@@ -46,5 +46,3 @@ A continuación, configuramos el cliente remmina con una nueva conexión de tipo
 Y ya podemos conectar para acceder a la máquina. La primera vez que nos conectemos tendremos que aceptar el certificado del equipo Windows:
 
 ![acceso](img/acceso3.png)
-
-* [Vídeo: Acceso a las máquinas virtuales desde el exterior](https://youtu.be/fWxsb4694iI)

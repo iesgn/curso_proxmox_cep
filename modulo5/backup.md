@@ -51,5 +51,3 @@ Para seguir profundizando:
 * [Backup and Restore](https://pve.proxmox.com/wiki/Backup_and_Restore)
 
 ---
-
-* [Vídeo: Copias de seguridad de máquinas virtuales](https://youtu.be/V-7xGQ72xbs)

@@ -43,6 +43,3 @@ El uso de mecanismos de virtualización revolucionó las metodologías que hemos
 * No son necesarios dispositivos físicos para la realización de muchas prácticas.
 * Se pueden usar máquinas virtuales para probar nuevas cosas, con la ventaja que si "rompemos" algo se eliminan y se vuelven a crear.
 * ...
-
-
-* [Vídeo: ¿Qué es la virtualización?](https://youtu.be/tyRWin8TZKM)

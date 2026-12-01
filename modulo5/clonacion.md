@@ -21,5 +21,3 @@ Una vez producida la clonación tendremos una nueva máquina virtual igual a la 
 ![clonación](img/clonacion3.png "clonación")
 
 Proxmox genera una nueva dirección MAC para la tarjeta de red de la máquina clonada, por lo que, si la red se configura por DHCP, recibirá una dirección IP distinta. Sin embargo, el sistema operativo de las dos máquinas es idéntico, por lo que tendremos que modificar alguna configuración de la nueva máquina: por ejemplo, el hostname, la configuración de red si usa una dirección IP estática, ...
-
-* [Vídeo: Clonación de máquinas virtuales](https://youtu.be/evFdEc3ChjE)

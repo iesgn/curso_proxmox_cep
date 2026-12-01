@@ -137,5 +137,3 @@ estudiaremos en el siguiente apartado:
 Al terminar, la máquina ya tiene conexión de red.
 
 Para más información: [Windows VirtIO Drivers](https://pve.proxmox.com/wiki/Windows_VirtIO_Drivers) y [Windows 11 guest best practices](https://pve.proxmox.com/wiki/Windows_11_guest_best_practices).
-
-* [Vídeo: Creación de máquinas virtuales Windows](https://youtu.be/N_2n2x4lo2U)

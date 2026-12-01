@@ -63,5 +63,3 @@ Una vez que se ha creado el contenedor, podemos iniciarlo:
 Y acceder a él por medio de la consola, con el usuario `root` y la contraseña que indicamos al crearlo:
 
 ![img](img/lxc10.png)
-
-* [Vídeo: Creación de contenedores Linux](https://youtu.be/VkanQG31Cjk)

@@ -80,5 +80,3 @@ Hyper-V se activa, por ejemplo, si usamos **WSL2**, **Docker Desktop** o **Windo
 ## Si usas un Mac con procesador Apple (M1, M2, ...)
 
 VirtualBox en los equipos Mac con procesadores Apple solo puede ejecutar sistemas operativos para la arquitectura ARM y no ofrece virtualización anidada, por lo que no podrás seguir el curso de esta manera. En este caso necesitarás utilizar un equipo con procesador Intel o AMD.
-
-* [Vídeo: Preparando un laboratorio para testear Proxmox VE](https://youtu.be/DVTuTRJcTGY)

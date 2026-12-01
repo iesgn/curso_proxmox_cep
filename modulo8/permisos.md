@@ -135,5 +135,3 @@ Por lo tanto, además de los permisos sobre las máquinas virtuales y las fuente
 ![usuarios](img/usuario27.png)
 
 De esta forma podemos asegurar que un alumno sólo utilice las redes que ha creado el administrador. Recuerda que los Linux Bridge no se pueden agrupar en un pool de recursos, por lo que los permisos sobre las redes se asignan siempre con estas rutas. Además, para crear nuevos Linux Bridge hace falta el privilegio `Sys.Modify`, que sólo tiene el rol `Administrator`.
-
-* [Vídeo: Gestión de Permisos](https://youtu.be/hodVVKQ6Y_4)

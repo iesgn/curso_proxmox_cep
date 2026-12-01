@@ -59,5 +59,3 @@ aparecen las opciones propias de ese nodo, veamos algunas de ellas:
 * ...
 
 ---
-
-* [Vídeo: Introducción al clúster Proxmox VE](https://youtu.be/6hXuu00aWCo)

@@ -48,5 +48,3 @@ Para eliminar un contenedor LXC tenemos que pararlo (con el contenedor en ejecuc
 ![img](img/gestion3.png)
 
 Para eliminarlo se nos pedirá el identificador del contenedor para la confirmación.
-
-* [Vídeo: Gestión de contenedores Linux](https://youtu.be/vCNeGYBfMZI)

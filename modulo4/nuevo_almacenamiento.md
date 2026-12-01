@@ -65,7 +65,3 @@ tmpfs            484M      0  484M   0% /tmp
 tmpfs             97M   8,0K   97M   1% /run/user/1000
 /dev/sdb         974M   280K  906M   1% /mnt
 ```
-
-* [Vídeo: Añadir nuevos discos a una máquina virtual](https://youtu.be/hOZpZhkjlUE)
-
-

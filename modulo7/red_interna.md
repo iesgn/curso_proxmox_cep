@@ -58,5 +58,3 @@ Para aplicarlos vamos a **Datacenter - SDN** y pulsamos el botón **Apply**. La 
 ![img](img/sdn8.png)
 
 A partir de este momento, al crear o modificar una tarjeta de red, podemos elegir el bridge **vnet1**. Las máquinas conectadas a él tendrán que configurarse con una IP de la red `10.10.10.0/24` y con la puerta de enlace `10.10.10.1`, y tendrán acceso al exterior gracias al SNAT que hace el servidor Proxmox.
-
-* [Vídeo: Configuración de una red interna](https://youtu.be/LjUUSj4SjC8)

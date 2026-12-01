@@ -19,5 +19,3 @@ Si elegimos un snapshot podremos borrarlo (**Remove**), modificar su informació
 Puede ser muy interesante tomar instantáneas periódicamente a una máquina virtual. Si tenemos cualquier problema con la máquina podemos volver a un estado estable anterior. Hay que tener en cuenta que un snapshot **no es una copia de seguridad**: se guarda en la misma fuente de almacenamiento que los discos de la máquina, por lo que si perdemos ese almacenamiento perderemos también los snapshots.
 
 En un ámbito educativo, como son nuestros ciclos formativos de Formación Profesional, el uso de esta característica puede ser muy útil para el alumno, ya que puede experimentar distintas soluciones y si tienen algún problema, puede volver al estado original y no tener que eliminar la máquina.
-
-* [Vídeo: Snapshots de máquinas virtuales](https://youtu.be/OpOj6tYw4L4)

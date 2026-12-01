@@ -13,5 +13,3 @@ A continuación, elegimos la fuente de almacenamiento donde vamos a crear el vol
 El nuevo volumen aparece en **Resources** como **Mount Point (mp0)**. Accedemos a la consola del contenedor y comprobamos que se ha montado el volumen en el directorio indicado:
 
 ![mount](img/mount3.png)
-
-* [Vídeo: Añadir almacenamiento a un contenedor LXC](https://youtu.be/a9dVQRLZN-s)

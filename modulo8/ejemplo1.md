@@ -28,5 +28,3 @@ Y asignamos los permisos: a los administradores el rol `Administrator` y a los a
 3. Finalmente, si accedemos con el `user3` (auditor), observamos que sólo tenemos la posibilidad de ver información, por ejemplo los botones de crear máquinas virtuales o contenedores aparecen deshabilitados:
 
     ![usuarios](img/usuario17.png)
-
-* [Vídeo: Ejemplo 1: Especificar tipos de usuarios](https://youtu.be/WKBUaICS8B8)

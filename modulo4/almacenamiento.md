@@ -103,5 +103,3 @@ Para seguir profundizando:
 * [Proxmox VE Storage](https://pve.proxmox.com/pve-docs/pve-admin-guide.html#chapter_storage)
 
 ---
-
-* [Vídeo: Introducción al almacenamiento en Proxmox VE](https://youtu.be/UmSbp9UlvxQ)

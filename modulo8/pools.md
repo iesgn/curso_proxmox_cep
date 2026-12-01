@@ -31,5 +31,3 @@ Al crear una máquina virtual o un contenedor podemos indicar al pool de recurso
 De la misma forma al clonar una máquina o contenedor, también podemos indicar el pool al que va a pertenecer:
 
 ![usuarios](img/usuario9.png)
-
-* [Vídeo: Gestión de Pools de Recursos](https://youtu.be/OWe0zhlHJkk)

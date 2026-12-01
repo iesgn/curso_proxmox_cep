@@ -30,6 +30,3 @@ Como en el apartado anterior, las dos máquinas son iguales por lo que tendremos
 Por último, indicar que podemos cambiar las características hardware de una plantilla (por ejemplo, el uso de RAM) desde su apartado **Hardware**. De esta forma las nuevas máquinas creadas a partir de ella tendrán las mismas características que hemos modificado. Observa que el disco de la plantilla ha pasado a llamarse `base-102-disk-0`:
 
 ![plantilla](img/plantilla5.png)
-
-* [Vídeo: Convirtiendo máquinas virtuales en plantillas](https://youtu.be/vJkuuPzMxGY)
-

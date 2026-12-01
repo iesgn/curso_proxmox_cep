@@ -34,5 +34,3 @@ Se abre una ventana donde vemos el proceso de descarga:
 Podemos comprobar que tenemos la plantilla disponible:
 
 ![img](img/template5.png)
-
-* [Vídeo: Gestionando plantillas de contenedores](https://youtu.be/4hlsIGCMzJg)
