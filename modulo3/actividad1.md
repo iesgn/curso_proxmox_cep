@@ -15,6 +15,8 @@ Para superar la actividad deberás entregar en un fichero comprimido los siguien
 
 ## Parte voluntaria (No hay que entregar nada)
 
+**Nota**: Solo es recomendable que hagas esta parte si has instalado Proxmox VE en una máquina física.
+
 Si quieres practicar también con Windows, puedes crear una máquina virtual con el sistema operativo Windows. Para ello:
 
 1. Sube una imagen ISO de **Windows 11 Pro**.
