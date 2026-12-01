@@ -37,7 +37,7 @@ De forma más concreta estos objetivos se pueden enumerar en:
 * Conocer las diferentes técnicas de virtualización que nos ofrece Proxmox VE.
 * Gestionar el ciclo de vida de las máquinas virtuales en Proxmox VE.
 * Conocer y trabajar con las distintas fuentes de almacenamiento que nos ofrece este sistema.
-* Gestionar el ciclo de vida de los contenedores LCX en Proxmox VE.
+* Gestionar el ciclo de vida de los contenedores LXC en Proxmox VE.
 * Conocer los aspectos fundamentales de la gestión de redes en Proxmox VE.
 * Introducir los conceptos más importantes para la gestión de usuarios.
 
@@ -70,29 +70,21 @@ Finalmente, la realización de este curso puede ayudar a los profesores de la fa
     * [Creación de máquinas virtuales Windows](modulo3/creacion_windows.md)
     * [Instalación de Qemu-guest-agent en las máquinas virtuales](modulo3/agent.md)
     * [Acceso a las máquinas virtuales desde el exterior](modulo3/acceso.md)
-        * [Actividad 3.1: Creación de una máquina virtual Linux (OBLIGATORIA)](modulo3/actividad1.md)
-        * [Actividad 3.2: Creación de una máquina virtual Windows (OBLIGATORIA)](modulo3/actividad2.md)
-        * [Actividad 3.3: Instalación de Qemu-guest-agent (VOLUNTARIA)](modulo3/actividad3.md)
-        * [Actividad 3.4: Instalación de servicios en una máquina virtual (VOLUNTARIA)](modulo3/actividad4.md)
+        * [Actividad 3.1: Creación de máquinas virtuales (OBLIGATORIA)](modulo3/actividad1.md)
 
 4. Gestionando el almacenamiento
     * [Introducción al almacenamiento en Proxmox VE](modulo4/almacenamiento.md)
     * [Creación de una fuente de almacenamiento de tipo Directory](modulo4/directory.md)
     * [Añadir nuevos discos a una máquina virtual](modulo4/nuevo_almacenamiento.md)
     * [Gestión de los discos de una máquina virtual](modulo4/gestion_almacenamiento.md)
-        * [Actividad 4.1: Creación de una fuente de almacenamiento para trabajar con imágenes de discos (OBLIGATORIA)](modulo4/actividad1.md)
-        * [Actividad 4.2: Añadir nuevos discos a una máquina virtual (OBLIGATORIA)](modulo4/actividad2.md)
-        * [Actividad 4.3: Gestión de discos (VOLUNTARIA)](modulo4/actividad3.md)
+        * [Actividad 4.1: Gestión del almacenamiento con Proxmox (OBLIGATORIA)](modulo4/actividad1.md)
 
 5. Clonación, instantáneas y copias de seguridad
     * [Clonación de máquinas virtuales](modulo5/clonacion.md)
     * [Convirtiendo máquinas virtuales en plantillas](modulo5/plantillas.md)
     * [Snapshots de máquinas virtuales](modulo5/snapshot.md)
     * [Copias de seguridad de máquinas virtuales](modulo5/backup.md)
-        * [Actividad 5.1: Clonación de máquinas virtuales (OBLIGATORIA)](modulo5/actividad1.md)
-        * [Actividad 5.2: Trabajando con plantillas (OBLIGATORIA)](modulo5/actividad2.md)
-        * [Actividad 5.3: Snapshots de máquinas virtuales (VOLUNTARIA)](modulo5/actividad3.md)
-        * [Actividad 5.4: Copias de seguridad de máquinas virtuales (VOLUNTARIA)](modulo5/actividad4.md)
+        * [Actividad 5.1: Clonación, plantillas, instantáneas y copias de seguridad (OBLIGATORIA)](modulo5/actividad1.md)
 
 6. Trabajando con Linux Containers
     * [Proxmox y LXC](modulo6/introduccion.md)
@@ -100,8 +92,7 @@ Finalmente, la realización de este curso puede ayudar a los profesores de la fa
     * [Creación de contenedores Linux](modulo6/contenedor.md)
     * [Gestión de contenedores Linux](modulo6/gestion.md)
     * [Añadir almacenamiento a un contenedor LXC](modulo6/mount.md)
-        * [Actividad 6.1: Creación de un contenedor LXC (OBLIGATORIA)](modulo6/actividad1.md)
-        * [Actividad 6.2: Añadir almacenamiento a un contenedor LXC (OBLIGATORIA)](modulo6/actividad2.md)
+        * [Actividad 6.1: Creación y almacenamiento de un contenedor LXC (OBLIGATORIA)](modulo6/actividad1.md)
 
 7. Introducción a las redes en Proxmox
     * [Gestionando redes en Proxmox VE](modulo7/introduccion.md)
@@ -110,9 +101,7 @@ Finalmente, la realización de este curso puede ayudar a los profesores de la fa
     * [Conexión de una máquina virtual a la red interna](modulo7/conexion_red_intena.md)
     * [Conexión de un contenedor LXC a la red interna](modulo7/conexion_red_intena2.md)
     * [Introducción al cortafuegos de Proxmox VE](modulo7/cortafuegos.md)
-        * [Actividad 7.1: Creación de un red interna (OBLIGATORIA)](modulo7/actividad1.md)
-        * [Actividad 7.2: Trabajando con el cortafuegos (OBLIGATORIA)](modulo7/actividad2.md)
-        * [Actividad 7.3: Configuración de un router (VOLUNTARIA)](modulo7/actividad3.md)
+        * [Actividad 7.1: Configuración de una red interna y del cortafuegos (OBLIGATORIA)](modulo7/actividad1.md)
         
 
 8. Gestión de usuarios en Proxmox VE
@@ -138,24 +127,19 @@ Con objeto que los participantes en el curso puedan planificar sus sesiones de t
 | MOD 2 | 2.1: Instalación de Proxmox VE | 2 h | 2ª |
 | MOD 2 | Actividad 2.1: Instalación y acceso a Proxmox VE (OBLIGATORIA) | 2 h | 2ª |
 | MOD 3 | 3.1: Creación de máquinas virtuales | 3 h | 3ª |
-| MOD 3 | Actividad 3.1: Creación de una máquina virtual Linux (OBLIGATORIA)| 1 h | 3ª |
-| MOD 3 | Actividad 3.2: Creación de una máquina virtual Windows (OBLIGATORIA)| 1 h | 3ª |
+| MOD 3 | Actividad 3.1: Creación de máquinas virtuales (OBLIGATORIA)| 2 h | 3ª |
 | MOD 4 | 4.1: Gestionando el almacenamiento | 3 h | 4ª |
-| MOD 4 | Actividad 4.1: Creación de una fuente de almacenamiento para trabajar con imágenes de discos (OBLIGATORIA)| 1 h | 4ª |
-| MOD 4 | Actividad 4.2: Añadir nuevos discos a una máquina virtual (OBLIGATORIA)| 1 h | 4ª |
+| MOD 4 | Actividad 4.1: Gestión del almacenamiento con Proxmox (OBLIGATORIA)| 2 h | 4ª |
 | MOD 5 | 5.1: Clonación, instantáneas y copias de seguridad | 3 h | 5ª |
-| MOD 5 | Actividad 5.1: Clonación de máquinas virtuales (OBLIGATORIA)| 1 h | 5ª |
-| MOD 5 | Actividad 5.2: Trabajando con plantillas (OBLIGATORIA)| 1 h | 5ª |
+| MOD 5 | Actividad 5.1: Clonación, plantillas, instantáneas y copias de seguridad (OBLIGATORIA)| 2 h | 5ª |
 | MOD 6 | 6.1: Trabajando con Linux Containers | 3 h | 6ª |
-| MOD 6 | Actividad 6.1: Creación de un contenedor LXC (OBLIGATORIA)| 1 h | 6ª |
-| MOD 6 | Actividad 6.2: Añadir almacenamiento a un contenedor LXC (OBLIGATORIA)| 1 h | 6ª |
+| MOD 6 | Actividad 6.1: Creación y almacenamiento de un contenedor LXC (OBLIGATORIA)| 2 h | 6ª |
 | MOD 7 | 7.1: Introducción a las redes en Proxmox| 3 h | 7ª |
-| MOD 7 | Actividad 7.1: Creación de un red interna (OBLIGATORIA)| 1 h | 7ª |
-| MOD 7 | Actividad 7.2: Trabajando con el cortafuegos (OBLIGATORIA)| 1 h | 7ª |
+| MOD 7 | Actividad 7.1: Configuración de una red interna y del cortafuegos (OBLIGATORIA)| 2 h | 7ª |
 | MOD 8 | 8.1: Gestión de usuarios | 3 h | 8ª |
 | MOD 8 | Actividad 8.1: Gestión de usuarios (OBLIGATORIA)| 2 h | 8ª |
 | FINAL | Foro de Reflexión. ¿Utilizarías Proxmox VE en tu instituto? (OBLIGATORIA) | 30' | 8ª |
-| FINAL | Foro: Nos depedimos | 30' | 8ª |
+| FINAL | Foro: Nos despedimos | 30' | 8ª |
 | FINAL | Cuestionario de valoración del curso (OBLIGATORIA) | 30' | 8ª |
 
 ## Metodología
