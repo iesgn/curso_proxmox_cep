@@ -1,4 +1,4 @@
-# ACTIVIDAD Nº 1
+# ACTIVIDAD Nº 7.1
 
 ## TÍTULO DE LA ACTIVIDAD: Configuración de una red interna y del cortafuegos
 

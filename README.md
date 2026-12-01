@@ -59,7 +59,7 @@ Finalmente, la realización de este curso puede ayudar a los profesores de la fa
     * [Vista general de la GUI de Proxmox VE](modulo2/vista_general.md)
     * [Introducción al clúster Proxmox VE](modulo2/introduccion_cluster.md)
     * [Almacenamiento y redes disponibles](modulo2/almacenamiento_redes.md)
-        * [Actividad 2.1: Instalación y acceso a Proxmox VE (OBLIGATORIA)](modulo2/actividad1.md)
+        * [Actividad 2.1: Instalación y acceso a Proxmox VE](modulo2/actividad1.md)
 
 3. Creación de máquinas virtuales
     * [Gestión de imágenes ISO](modulo3/iso.md)
@@ -70,21 +70,21 @@ Finalmente, la realización de este curso puede ayudar a los profesores de la fa
     * [Creación de máquinas virtuales Windows](modulo3/creacion_windows.md)
     * [Instalación de Qemu-guest-agent en las máquinas virtuales](modulo3/agent.md)
     * [Acceso a las máquinas virtuales desde el exterior](modulo3/acceso.md)
-        * [Actividad 3.1: Creación de máquinas virtuales (OBLIGATORIA)](modulo3/actividad1.md)
+        * [Actividad 3.1: Creación de máquinas virtuales](modulo3/actividad1.md)
 
 4. Gestionando el almacenamiento
     * [Introducción al almacenamiento en Proxmox VE](modulo4/almacenamiento.md)
     * [Creación de una fuente de almacenamiento de tipo Directory](modulo4/directory.md)
     * [Añadir nuevos discos a una máquina virtual](modulo4/nuevo_almacenamiento.md)
     * [Gestión de los discos de una máquina virtual](modulo4/gestion_almacenamiento.md)
-        * [Actividad 4.1: Gestión del almacenamiento con Proxmox (OBLIGATORIA)](modulo4/actividad1.md)
+        * [Actividad 4.1: Gestión del almacenamiento con Proxmox](modulo4/actividad1.md)
 
 5. Clonación, instantáneas y copias de seguridad
     * [Clonación de máquinas virtuales](modulo5/clonacion.md)
     * [Convirtiendo máquinas virtuales en plantillas](modulo5/plantillas.md)
     * [Snapshots de máquinas virtuales](modulo5/snapshot.md)
     * [Copias de seguridad de máquinas virtuales](modulo5/backup.md)
-        * [Actividad 5.1: Clonación, plantillas, instantáneas y copias de seguridad (OBLIGATORIA)](modulo5/actividad1.md)
+        * [Actividad 5.1: Clonación, plantillas, instantáneas y copias de seguridad](modulo5/actividad1.md)
 
 6. Trabajando con Linux Containers
     * [Proxmox y LXC](modulo6/introduccion.md)
@@ -92,7 +92,7 @@ Finalmente, la realización de este curso puede ayudar a los profesores de la fa
     * [Creación de contenedores Linux](modulo6/contenedor.md)
     * [Gestión de contenedores Linux](modulo6/gestion.md)
     * [Añadir almacenamiento a un contenedor LXC](modulo6/mount.md)
-        * [Actividad 6.1: Creación y almacenamiento de un contenedor LXC (OBLIGATORIA)](modulo6/actividad1.md)
+        * [Actividad 6.1: Creación y almacenamiento de un contenedor LXC](modulo6/actividad1.md)
 
 7. Introducción a las redes en Proxmox
     * [Gestionando redes en Proxmox VE](modulo7/introduccion.md)
@@ -101,7 +101,7 @@ Finalmente, la realización de este curso puede ayudar a los profesores de la fa
     * [Conexión de una máquina virtual a la red interna](modulo7/conexion_red_intena.md)
     * [Conexión de un contenedor LXC a la red interna](modulo7/conexion_red_intena2.md)
     * [Introducción al cortafuegos de Proxmox VE](modulo7/cortafuegos.md)
-        * [Actividad 7.1: Configuración de una red interna y del cortafuegos (OBLIGATORIA)](modulo7/actividad1.md)
+        * [Actividad 7.1: Configuración de una red interna y del cortafuegos](modulo7/actividad1.md)
         
 
 8. Gestión de usuarios en Proxmox VE
@@ -111,7 +111,7 @@ Finalmente, la realización de este curso puede ayudar a los profesores de la fa
     * [Gestión de Permisos](modulo8/permisos.md)
     * [Ejemplo 1: Especificar tipos de usuarios](modulo8/ejemplo1.md)
     * [Ejemplo 2: Aislamiento de usuarios](modulo8/ejemplo2.md)
-        * [Actividad 8.1: Gestión de usuarios (OBLIGATORIA)](modulo8/actividad1.md)
+        * [Actividad 8.1: Gestión de usuarios](modulo8/actividad1.md)
 
 ## Agenda
 
@@ -121,26 +121,26 @@ Con objeto que los participantes en el curso puedan planificar sus sesiones de t
 | :----: | :-------- | :---: | :----: |
 | INICIO | 0.1. Guía del curso | 30' | 1ª |
 | INICIO | 0.2. Ayuda para conocer el Aula Virtual | 1 h | 1ª |
-| INICIO | 0.3. Nos presentamos (OBLIGATORIA) | 30' | 1ª |
+| INICIO | 0.3. Nos presentamos | 30' | 1ª |
 | MOD 1 | 1.1. Introducción a la virtualización con Proxmox VE | 2 h | 1ª |
 | MOD 1 | 1.1: Actividad 1.1: ¿Qué experiencia previa tienes sobre virtualización? | 30' | 1ª |
 | MOD 2 | 2.1: Instalación de Proxmox VE | 2 h | 2ª |
-| MOD 2 | Actividad 2.1: Instalación y acceso a Proxmox VE (OBLIGATORIA) | 2 h | 2ª |
+| MOD 2 | Actividad 2.1: Instalación y acceso a Proxmox VE | 2 h | 2ª |
 | MOD 3 | 3.1: Creación de máquinas virtuales | 3 h | 3ª |
-| MOD 3 | Actividad 3.1: Creación de máquinas virtuales (OBLIGATORIA)| 2 h | 3ª |
+| MOD 3 | Actividad 3.1: Creación de máquinas virtuales| 2 h | 3ª |
 | MOD 4 | 4.1: Gestionando el almacenamiento | 3 h | 4ª |
-| MOD 4 | Actividad 4.1: Gestión del almacenamiento con Proxmox (OBLIGATORIA)| 2 h | 4ª |
+| MOD 4 | Actividad 4.1: Gestión del almacenamiento con Proxmox| 2 h | 4ª |
 | MOD 5 | 5.1: Clonación, instantáneas y copias de seguridad | 3 h | 5ª |
-| MOD 5 | Actividad 5.1: Clonación, plantillas, instantáneas y copias de seguridad (OBLIGATORIA)| 2 h | 5ª |
+| MOD 5 | Actividad 5.1: Clonación, plantillas, instantáneas y copias de seguridad| 2 h | 5ª |
 | MOD 6 | 6.1: Trabajando con Linux Containers | 3 h | 6ª |
-| MOD 6 | Actividad 6.1: Creación y almacenamiento de un contenedor LXC (OBLIGATORIA)| 2 h | 6ª |
+| MOD 6 | Actividad 6.1: Creación y almacenamiento de un contenedor LXC| 2 h | 6ª |
 | MOD 7 | 7.1: Introducción a las redes en Proxmox| 3 h | 7ª |
-| MOD 7 | Actividad 7.1: Configuración de una red interna y del cortafuegos (OBLIGATORIA)| 2 h | 7ª |
+| MOD 7 | Actividad 7.1: Configuración de una red interna y del cortafuegos| 2 h | 7ª |
 | MOD 8 | 8.1: Gestión de usuarios | 3 h | 8ª |
-| MOD 8 | Actividad 8.1: Gestión de usuarios (OBLIGATORIA)| 2 h | 8ª |
-| FINAL | Foro de Reflexión. ¿Utilizarías Proxmox VE en tu instituto? (OBLIGATORIA) | 30' | 8ª |
+| MOD 8 | Actividad 8.1: Gestión de usuarios| 2 h | 8ª |
+| FINAL | Foro de Reflexión. ¿Utilizarías Proxmox VE en tu instituto? | 30' | 8ª |
 | FINAL | Foro: Nos despedimos | 30' | 8ª |
-| FINAL | Cuestionario de valoración del curso (OBLIGATORIA) | 30' | 8ª |
+| FINAL | Cuestionario de valoración del curso | 30' | 8ª |
 
 ## Metodología
 

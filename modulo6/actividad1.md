@@ -1,4 +1,4 @@
-# ACTIVIDAD Nº 1
+# ACTIVIDAD Nº 6.1
 
 ## TÍTULO DE LA ACTIVIDAD: Creación y almacenamiento de un contenedor LXC
 

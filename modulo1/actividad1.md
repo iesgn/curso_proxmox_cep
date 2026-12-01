@@ -1,4 +1,4 @@
-# ACTIVIDAD Nº 1
+# ACTIVIDAD Nº 1.1
 
 ## TÍTULO DE LA ACTIVIDAD: Foro: ¿Qué experiencia previa tienes sobre virtualización?
 

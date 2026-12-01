@@ -1,4 +1,4 @@
-# ACTIVIDAD Nº 1
+# ACTIVIDAD Nº 2.1
 
 ## TÍTULO DE LA ACTIVIDAD: Instalación y acceso a Proxmox VE
 
