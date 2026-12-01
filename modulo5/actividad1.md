@@ -1,8 +1,4 @@
-# ACTIVIDAD Nº 5.1
-
-## TÍTULO DE LA ACTIVIDAD: Clonación, plantillas, instantáneas y copias de seguridad
-
-## TEXTO DE LA ACTIVIDAD
+# Actividad Nº 5.1: Clonación, plantillas, instantáneas y copias de seguridad
 
 En esta actividad vamos a clonar una máquina virtual, convertirla en plantilla y crear una nueva máquina a partir de ella. Para que las capturas sean más sencillas de revisar, vamos a usar nombres fijos:
 

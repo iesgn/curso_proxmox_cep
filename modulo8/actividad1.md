@@ -1,8 +1,4 @@
-# ACTIVIDAD Nº 8.1
-
-## TÍTULO DE LA ACTIVIDAD: Gestión de usuarios
-
-## TEXTO DE LA ACTIVIDAD
+# Actividad Nº 8.1: Gestión de usuarios
 
 Elige uno de los dos ejemplos que se han presentado en los contenidos, configúralo en tu entorno de Proxmox y comprueba su funcionamiento.
 

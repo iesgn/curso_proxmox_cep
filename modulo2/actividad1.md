@@ -1,8 +1,4 @@
-# ACTIVIDAD Nº 2.1
-
-## TÍTULO DE LA ACTIVIDAD: Instalación y acceso a Proxmox VE
-
-## TEXTO DE LA ACTIVIDAD
+# Actividad Nº 2.1: Instalación y acceso a Proxmox VE
 
 Vamos a instalar el sistema de virtualización Proxmox VE, para ello sigue los siguientes pasos:
 

@@ -1,8 +1,4 @@
-# ACTIVIDAD Nº 3.1
-
-## TÍTULO DE LA ACTIVIDAD: Creación de máquinas virtuales
-
-## TEXTO DE LA ACTIVIDAD
+# Actividad Nº 3.1: Creación de máquinas virtuales
 
 En esta actividad vamos a crear nuestra primera máquina virtual. Para ello:
 

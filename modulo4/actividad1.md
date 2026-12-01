@@ -1,8 +1,4 @@
-# ACTIVIDAD Nº 4.1
-
-## TÍTULO DE LA ACTIVIDAD: Gestión del almacenamiento con Proxmox
-
-## TEXTO DE LA ACTIVIDAD
+# Actividad Nº 4.1: Gestión del almacenamiento con Proxmox
 
 En esta actividad vamos a crear una fuente de almacenamiento de tipo Directory para trabajar con imágenes de discos y vamos a añadir un nuevo disco a una máquina virtual. Para ello necesitas tener una máquina virtual ya creada, a la que añadirás el disco. Sigue los siguientes pasos:
 

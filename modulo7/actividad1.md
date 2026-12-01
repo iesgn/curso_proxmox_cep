@@ -1,8 +1,4 @@
-# ACTIVIDAD Nº 7.1
-
-## TÍTULO DE LA ACTIVIDAD: Configuración de una red interna y del cortafuegos
-
-## TEXTO DE LA ACTIVIDAD
+# Actividad Nº 7.1: Configuración de una red interna y del cortafuegos
 
 En esta actividad vamos a crear una red interna, conectar una máquina virtual y un contenedor LXC a ella, y configurar el cortafuegos de la máquina virtual. Para ello:
 

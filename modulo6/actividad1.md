@@ -1,8 +1,4 @@
-# ACTIVIDAD Nº 6.1
-
-## TÍTULO DE LA ACTIVIDAD: Creación y almacenamiento de un contenedor LXC
-
-## TEXTO DE LA ACTIVIDAD
+# Actividad Nº 6.1: Creación y almacenamiento de un contenedor LXC
 
 En esta actividad vamos a crear un contenedor LXC y añadirle un volumen de almacenamiento. Para ello:
 
