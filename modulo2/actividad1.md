@@ -7,7 +7,11 @@
 Vamos a instalar el sistema de virtualización Proxmox VE, para ello sigue los siguientes pasos:
 
 1. Descarga la imagen de ISO de Proxmox VE 9.
-2. Elige un hipervisor de máquinas virtuales y configura una máquina virtual con las características recomendadas que se han presentado en el contenido del tema. Recuerda que también puedes usar una máquina física para la realización del curso con recursos suficientes.
+2. Elige una de estas dos alternativas para instalar Proxmox VE:
+
+    * **La más deseable, si es posible:** instalar Proxmox VE en una **máquina física** con recursos suficientes. Así evitas la virtualización anidada y tendrás mucho más rendimiento.
+    * **La segunda opción:** usar un sistema de virtualización (en el curso hemos explicado **VirtualBox**) y crear una máquina virtual con las características recomendadas que hemos visto en el contenido del tema. En este caso usarás virtualización anidada y tendrás menos rendimiento; por ejemplo, la instalación de una máquina virtual con Windows puede darte muchos problemas.
+
 3. Realiza la instalación como se ha explicado en el contenido del tema.
 
 Para superar la actividad deberás entregar en un fichero comprimido los siguientes pantallazos:
@@ -56,4 +60,4 @@ No
 
 ## TIEMPO ESTIMADO PARA REALIZAR LA ACTIVIDAD
 
-1 hora
+2 horas
