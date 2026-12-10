@@ -24,8 +24,8 @@ El curso va dirigido a docentes que impartan docencia en ciclos pertenecientes a
 
 Lo ideal para la realización de este curso es el uso de un equipo físico donde se instale el software Proxmox VE. Como somos conscientes que puede ser complicado cumplir este requisito, se utilizará una máquina virtual para la instalación del software (preferiblemente una máquina virtual gestionada en VirtualBox). Los requisitos recomendables para dicha máquina serían:
 
-* **8 Gb de RAM**
-* **100 Gb de disco duro**
+* **8 GB de RAM**
+* **100 GB de disco duro**
 * **4 núcleos de CPU**
 
 ### Objetivos

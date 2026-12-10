@@ -26,7 +26,7 @@ Podemos aumentar el tamaño de un disco con la opción *Resize* del menú *Disk 
 
 ![gestion_disco](img/gestion_disco4.png)
 
-Recuerda que el aumento de tamaño del disco es independiente del aumento del sistema de ficheros, por lo tanto, si accedemos a la máquina, podemos comprobar que el disco ahora es de 2Gb:
+Recuerda que el aumento de tamaño del disco es independiente del aumento del sistema de ficheros, por lo tanto, si accedemos a la máquina, podemos comprobar que el disco ahora es de 2 GiB:
 
 ```bash
 root@debian:~# lsblk
@@ -35,7 +35,7 @@ NAME   MAJ:MIN RM  SIZE RO TYPE MOUNTPOINTS
 sdb      8:16   0    2G  0 disk /mnt
 ```
 
-Pero que el sistema de archivo sigue siendo de 1Gb:
+Pero que el sistema de archivo sigue siendo de 1 GiB:
 
 ```bash
 root@debian:~# df -h
