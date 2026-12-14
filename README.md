@@ -22,11 +22,30 @@ El curso va dirigido a docentes que impartan docencia en ciclos pertenecientes a
 
 ## Requisitos
 
-Lo ideal para la realización de este curso es el uso de un equipo físico donde se instale el software Proxmox VE. Como somos conscientes que puede ser complicado cumplir este requisito, se utilizará una máquina virtual para la instalación del software (preferiblemente una máquina virtual gestionada en VirtualBox). Los requisitos recomendables para dicha máquina serían:
+El curso está dirigido a profesorado de la familia profesional de Informática y Comunicaciones, preferentemente con docencia en el CFGS de Administración de Sistemas Informáticos en Red. No es un curso de iniciación a la informática: es recomendable tener conocimientos previos de virtualización, instalación de sistemas operativos y uso básico de la línea de comandos.
 
-* **8 GB de RAM**
-* **100 GB de disco duro**
-* **4 núcleos de CPU**
+### Requisitos de hardware y sistema anfitrión
+
+Lo ideal es disponer de un equipo físico donde instalar Proxmox VE con soporte de virtualización por hardware (Intel VT-x o AMD-V) activado en la BIOS/UEFI. Como alternativa, se puede realizar el curso instalando Proxmox VE como máquina virtual con virtualización anidada. En ese caso se recomienda un equipo anfitrión con:
+
+* Procesador con virtualización por hardware activada (VT-x/AMD-V) y virtualización anidada habilitada.
+* Al menos 16 GB de RAM en el anfitrión (la máquina virtual de Proxmox VE necesitará 8 GB).
+* Al menos 120 GB de disco libre en el anfitrión (la máquina virtual de Proxmox VE necesitará 100 GB).
+* 4 núcleos de CPU disponibles para la máquina virtual.
+* Conexión a Internet de banda ancha.
+
+La máquina virtual de laboratorio se creará preferiblemente con VirtualBox 7.x (versión actual). Si el anfitrión es Windows, hay que comprobar que Hyper-V no está interceptando la virtualización (en VirtualBox no debe aparecer el icono de la tortuga verde). Si el anfitrión es Linux, también es válido VirtualBox o KVM/libvirt. macOS no está soportado de forma oficial para este laboratorio.
+
+### Requisitos de software
+
+* VirtualBox 7.x (o software de virtualización equivalente) para el laboratorio.
+* Imagen ISO de Proxmox VE 9.
+* Imagen ISO de Debian 13 (o distribución Linux similar) para las actividades de máquinas virtuales y contenedores.
+* Navegador web actualizado (Firefox o Chrome) para acceder a la GUI de Proxmox VE.
+* Cliente SSH (opcional, para acceder a las máquinas virtuales y contenedores).
+* Opcional: imagen ISO de Windows 11 Pro y de los drivers VirtIO para la parte voluntaria del módulo 3.
+
+No se requiere un servidor físico propio: todo el curso se puede realizar en el laboratorio virtual descrito, aunque el rendimiento será menor. Los requisitos de hardware indicados (8 GB de RAM, 100 GB de disco y 4 núcleos) son los mínimos recomendados para la máquina virtual de Proxmox VE.
 
 ### Objetivos
 
